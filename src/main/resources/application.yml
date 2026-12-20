@@ -1,0 +1,11 @@
+server:
+  port: ${PORT:8080}
+
+app:
+  db-path: ${DB_PATH:data/cobalt.db}
+  seed-dir: ${SEED_DATA_DIR:data}
+  default-tenant: cobalt-springs
+
+logging:
+  pattern:
+    console: '{"ts":"%d{yyyy-MM-dd''T''HH:mm:ss.SSSXXX}","level":"%level","logger":"%logger{20}","msg":"%replace(%msg){''\"'',''\\''"}%nopex"}%n'
