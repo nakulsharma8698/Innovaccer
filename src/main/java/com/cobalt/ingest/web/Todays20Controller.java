@@ -48,7 +48,6 @@ public class Todays20Controller {
 
         Map<String, List<GapWindow>> windowsByMember = loadWindows(WINDOWS_PATH);
 
-        // Uses existing GoldenMember records (already filtered to active, non-opted-out, non-empty openGaps)
         List<GoldenMember> candidates = new ArrayList<>();
         Set<String> careManagers = new TreeSet<>();
         for (GoldenMember m : ingestService.searchMembers(tenantId, null, "active")) {
